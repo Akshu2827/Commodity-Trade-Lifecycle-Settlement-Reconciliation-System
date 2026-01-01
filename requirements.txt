@@ -1,0 +1,6 @@
+pandas
+xlsxwriter
+openpyxl
+yfinance
+kaleido
+psycopg2-binary
